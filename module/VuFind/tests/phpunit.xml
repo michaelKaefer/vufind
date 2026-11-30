@@ -9,6 +9,9 @@
   displayDetailsOnPhpunitDeprecations="true"
   failOnWarning="true"
   cacheDirectory=".phpunit.cache">
+  <php>
+    <server name="VUFIND_ENV" value="testing" force="true" />
+  </php>
   <testsuites>
     <testsuite name="AllUnitTests">
       <directory>../../*/tests/unit-tests/src</directory>
